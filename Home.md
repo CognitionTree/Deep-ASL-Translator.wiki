@@ -8,6 +8,8 @@ Welcome to the Deep-Learning-Game-Agents wiki!
 
 [Datasets](https://github.com/Andy-Daniela/Deep-Learning-Game-Agents/wiki/Datasets)
 
+[Code](https://github.com/Andy-Daniela/Deep-Learning-Game-Agents/wiki/Code)
+
 
 
 
