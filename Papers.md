@@ -6,6 +6,8 @@
 
 [Real-Time American Sign Language Recognition with Convolutional Neural Netorks](http://cs231n.stanford.edu/reports2016/214_Report.pdf)
 
+This paper uses CNNs to classify an image (a single frame of a video) into a letter. It describes relevant challenges on page 1 column 2. A Softmax-based lost function is the optimization objective. It uses transfer learning from Berkeley Vision and Learning Center's GoogLeNet pretreated on the 2012 ILSVRC dataset. The datasets that were used were ASL FingerSpelling Dataset from University of Surrey's Center for Vision, Speech and Signal Processing (color images) and the Massey University Gesture dataset 2012. data augmentation was used by the authors.   
+
 [Sign Language Recognition using Convolutional Neural Networks](https://pdfs.semanticscholar.org/ee72/744bea3c77a8f490d766d87517b1a450d44b.pdf)
 
 [Evaluation of Deep Learning based Pose Estimation for Sign Language Recognition](https://arxiv.org/abs/1602.09065)
@@ -21,4 +23,3 @@
 [Deep Learning of Mouth Shapes for Sign Language](http://ieeexplore.ieee.org/document/7406418/)
 
 [Deep Sign: Hybrid CNN-HMM for Continuous Sign Language Recognition](https://www.researchgate.net/publication/306321553_Deep_Sign_Hybrid_CNN-HMM_for_Continuous_Sign_Language_Recognition)
-
