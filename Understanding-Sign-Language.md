@@ -12,3 +12,6 @@
 ### This includes some information gathered regarding Sign Language that is useful to know: 
 
 * Since there's no written form for ASL, there's not really a direct 1-to-1 mapping, but each sign is associated with its closest English translation (gloss) 
+
+* Two signs are assigned the same gloss iff they correspond to the same ASL lexical item.
+
