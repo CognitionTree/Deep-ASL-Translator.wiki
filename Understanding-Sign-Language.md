@@ -6,6 +6,9 @@
 
 * Lexicalized fingerspelling: fingerspelled words that have taken on the characteristics of a sign.
 
+* Gloss: approximate English translation that each sign is associated with
 
 
 ### This includes some information gathered regarding Sign Language that is useful to know: 
+
+* Since there's no written form for ASL, there's not really a direct 1-to-1 mapping, but each sign is associated with its closest English translation (gloss) 
