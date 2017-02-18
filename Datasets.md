@@ -1,2 +1,9 @@
 # Datasets
 [American Sign Language Lexicon Video Dataset (ASLLVD)](http://secrets.rutgers.edu/dai/queryPages/querySelection.php)
+
+
+# Other Useful Datasets (tentative):
+[Massey's hand gesture colour image dataset for ASL gestures](http://mro.massey.ac.nz/handle/10179/4514)
+
+[ILSVRC2012](http://www.image-net.org/challenges/LSVRC/2012/)
+* This is an option for transfer learning, maybe!
