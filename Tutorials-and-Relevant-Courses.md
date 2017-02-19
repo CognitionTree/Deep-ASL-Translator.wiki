@@ -9,3 +9,5 @@
 [Stanford's CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu)
 
 [MIT Deep Learning](https://www.youtube.com/watch?v=nFTQ7kHQWtc)
+
+[Good Tutorials and notes by Aymeric Damien](https://github.com/aymericdamien/TensorFlow-Examples)
