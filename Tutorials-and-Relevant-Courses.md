@@ -1,5 +1,5 @@
 # Tutorials:
-[TensorFlow](https://www.tensorflow.org/)
+[TensorFlow by Google](https://www.tensorflow.org/)
 
 [Tensor Flow London 2016](https://gotocon.com/dl/goto-london-2016/slides/MartinGorner_TensorflowAndDeepLearningWithoutAPhD.pdf)
 
