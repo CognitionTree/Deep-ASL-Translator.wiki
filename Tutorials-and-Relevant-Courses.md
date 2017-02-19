@@ -1,6 +1,9 @@
 # Tutorials:
 [TensorFlow](https://www.tensorflow.org/)
 
+[Tensor Flow London 2016](https://gotocon.com/dl/goto-london-2016/slides/MartinGorner_TensorflowAndDeepLearningWithoutAPhD.pdf)
+
+[CS224d Stanford](https://cs224d.stanford.edu/lectures/CS224d-Lecture7.pdf)
 
 # Courses:
 [Stanford's CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu)
