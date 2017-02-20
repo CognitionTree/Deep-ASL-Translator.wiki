@@ -15,6 +15,8 @@
 
 [MIT Deep Learning](https://www.youtube.com/watch?v=nFTQ7kHQWtc)
 
+[cs224d](http://cs224d.stanford.edu/)
+
 # Paper/Deep Learning Tool:
 [Dropout](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)
 
