@@ -17,3 +17,5 @@
 
 # Paper/Deep Learning Tool:
 [Dropout](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)
+
+[tsne](http://jmlr.org/papers/volume9/vandermaaten08a/vandermaaten08a.pdf)
