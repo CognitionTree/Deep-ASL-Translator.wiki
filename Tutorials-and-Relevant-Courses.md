@@ -12,5 +12,7 @@
 
 [MIT Deep Learning](https://www.youtube.com/watch?v=nFTQ7kHQWtc)
 
+[Install tsne](https://github.com/Learning-With-Purpose/Deep_ASL_Translator/wiki/Install-tsne)
+
 # Paper/Deep Learning Tool:
 [Dropout](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)
