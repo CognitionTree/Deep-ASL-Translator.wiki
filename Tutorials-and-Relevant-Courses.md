@@ -21,3 +21,7 @@
 [Dropout](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)
 
 [tsne](http://jmlr.org/papers/volume9/vandermaaten08a/vandermaaten08a.pdf)
+
+[Reading House Numbers](http://ufldl.stanford.edu/housenumbers/nips2011_housenumbers.pdf)
+
+[Multidigit NUmber Reconstruction](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42241.pdf)
