@@ -1,5 +1,7 @@
 # Tutorials:
-[TensorFlow by Google](https://www.tensorflow.org/)
+[TensorFlow General by Google](https://www.tensorflow.org/)
+
+[TensorFlow RNNs](https://www.tensorflow.org/tutorials/word2vec)
 
 [Tensor Flow London 2016](https://gotocon.com/dl/goto-london-2016/slides/MartinGorner_TensorflowAndDeepLearningWithoutAPhD.pdf)
 
