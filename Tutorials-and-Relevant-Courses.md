@@ -11,3 +11,6 @@
 [Stanford's CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu)
 
 [MIT Deep Learning](https://www.youtube.com/watch?v=nFTQ7kHQWtc)
+
+# Paper/Deep Learning Tool:
+[Dropout](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)
