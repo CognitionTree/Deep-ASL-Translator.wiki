@@ -12,4 +12,6 @@ Welcome to the Deep_ASL_Translator wiki!
 
 [Understanding Sign Language](https://github.com/Learning-With-Purpose/Deep_ASL_Translator/wiki/Understanding-Sign-Language)
 
+[Interesting/Useful Information](https://github.com/Learning-With-Purpose/Deep_ASL_Translator/wiki/Interesting)
+
 
