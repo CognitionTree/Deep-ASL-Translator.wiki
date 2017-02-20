@@ -1,4 +1,4 @@
-# Interesting For Latter
+# Interesting For Later
 Interesting information to look at when time available.
 
 ## Libraries
