@@ -7,12 +7,13 @@
 
 [Good Tutorials and notes by Aymeric Damien](https://github.com/aymericdamien/TensorFlow-Examples)
 
+
+[Install tsne](https://github.com/Learning-With-Purpose/Deep_ASL_Translator/wiki/Install-tsne)
+
 # Courses:
 [Stanford's CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu)
 
 [MIT Deep Learning](https://www.youtube.com/watch?v=nFTQ7kHQWtc)
-
-[Install tsne](https://github.com/Learning-With-Purpose/Deep_ASL_Translator/wiki/Install-tsne)
 
 # Paper/Deep Learning Tool:
 [Dropout](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)
