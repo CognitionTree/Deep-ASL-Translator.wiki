@@ -12,6 +12,8 @@
 
 [Install tsne](https://github.com/Learning-With-Purpose/Deep_ASL_Translator/wiki/Install-tsne)
 
+[Colah's blog](http://colah.github.io)
+
 # Courses:
 [Stanford's CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu)
 
