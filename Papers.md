@@ -1,5 +1,7 @@
 # Papers
 
+### Focussed specifically on sign language
+
 [The American Sign Language Lexicon Video Dataset](http://vlm1.uta.edu/%7Eathitsos/publications/athitsos_cvpr4hb2008.pdf)
 * Great introduction and motivation for project! 
 * There's not a dictionary to translate from ASL to english (just english to ASL)
