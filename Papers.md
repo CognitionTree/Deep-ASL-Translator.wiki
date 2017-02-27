@@ -36,3 +36,6 @@
 [Deep Learning of Mouth Shapes for Sign Language](http://ieeexplore.ieee.org/document/7406418/)
 
 [Deep Sign: Hybrid CNN-HMM for Continuous Sign Language Recognition](https://www.researchgate.net/publication/306321553_Deep_Sign_Hybrid_CNN-HMM_for_Continuous_Sign_Language_Recognition)
+
+### Focused On General Action recognition
+[Long-term Recurrent Convolutional Networks for Visual Recognition and Description](https://arxiv.org/pdf/1411.4389.pdf) 
