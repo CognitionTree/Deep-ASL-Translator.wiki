@@ -1,4 +1,7 @@
 # Tutorials:
+
+[Install CV2](https://jjyap.wordpress.com/2014/05/24/installing-opencv-2-4-9-on-mac-osx-with-python-support/)
+
 [TensorFlow General by Google](https://www.tensorflow.org/)
 
 [TensorFlow RNNs](https://www.tensorflow.org/tutorials/word2vec)
