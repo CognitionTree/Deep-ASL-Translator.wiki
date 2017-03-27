@@ -15,3 +15,6 @@
 
 * Two signs are assigned the same gloss iff they correspond to the same ASL lexical item.
 
+### Useful links for ASL information
+
+[NCSLGR Handshapes](http://www.bu.edu/asllrp/cslgr/pages/ncslgr-handshapes.html)
