@@ -1,7 +1,8 @@
 # Datasets
 [American Sign Language Lexicon Video Dataset (ASLLVD)](http://secrets.rutgers.edu/dai/queryPages/querySelection.php)
 
-
+[ASLLVD Updated Link](http://csr.bu.edu/asl/asllvd/annotate/index.html)
+* This contains the interface to download all videos of most updated dataset
 
 
 # Other Useful Datasets (tentative):
