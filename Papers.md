@@ -1,7 +1,6 @@
 # Papers
 
-### Focussed specifically on sign language
-
+### Describing Sign Language Datasets
 [The American Sign Language Lexicon Video Dataset](http://vlm1.uta.edu/%7Eathitsos/publications/athitsos_cvpr4hb2008.pdf)
 * Great introduction and motivation for project! 
 * There's not a dictionary to translate from ASL to english (just english to ASL)
@@ -11,6 +10,8 @@
 * Dataset too large, available for shipping?
 * Data collected for previous works available at http://ling.bu.edu/asllrpdata/queryPages/ 
 
+
+### Focussed specifically on Sign Language
 
 [Real-Time American Sign Language Recognition with Convolutional Neural Netorks](http://cs231n.stanford.edu/reports2016/214_Report.pdf)
 * This paper uses CNNs to classify an image (a single frame of a video) into a letter. 
