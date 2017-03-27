@@ -17,4 +17,10 @@
 
 ### Useful links for ASL information
 
+[ASLLVD Site](http://www.bu.edu/av/asllrp/dai-asllvd.html#download)
+* Contains general description of the dataset and annotations provided.
+* Also provides some key descriptions related to ASL understanding
+
 [NCSLGR Handshapes](http://www.bu.edu/asllrp/cslgr/pages/ncslgr-handshapes.html)
+* Provides descriptions of General handshapes used in ASL
+* Contains videos showing examples of each handshape from different views
