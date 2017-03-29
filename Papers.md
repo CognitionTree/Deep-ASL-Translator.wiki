@@ -41,4 +41,6 @@
 [Deep Sign: Hybrid CNN-HMM for Continuous Sign Language Recognition](https://www.researchgate.net/publication/306321553_Deep_Sign_Hybrid_CNN-HMM_for_Continuous_Sign_Language_Recognition)
 
 ### Focused On General Action recognition
-[Long-term Recurrent Convolutional Networks for Visual Recognition and Description](https://arxiv.org/pdf/1411.4389.pdf) 
+[Long-term Recurrent Convolutional Networks for Visual Recognition and Description](https://arxiv.org/pdf/1411.4389.pdf)
+
+[Large-scale Video Classification with Convolutional Neural Networks](http://vision.stanford.edu/pdf/karpathy14.pdf) 
