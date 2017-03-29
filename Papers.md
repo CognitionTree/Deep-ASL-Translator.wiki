@@ -43,4 +43,6 @@
 ### Focused On General Action recognition
 [Long-term Recurrent Convolutional Networks for Visual Recognition and Description](https://arxiv.org/pdf/1411.4389.pdf)
 
-[Large-scale Video Classification with Convolutional Neural Networks](http://vision.stanford.edu/pdf/karpathy14.pdf) 
+[Large-scale Video Classification with Convolutional Neural Networks](http://vision.stanford.edu/pdf/karpathy14.pdf)
+
+[Deep Learning for Video Classification and Captioning](https://arxiv.org/pdf/1609.06782.pdf)
