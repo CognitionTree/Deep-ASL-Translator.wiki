@@ -10,3 +10,5 @@
 
 [ILSVRC2012](http://www.image-net.org/challenges/LSVRC/2012/)
 * This is an option for transfer learning, maybe!
+
+[MPII Cooking Activities Dataset](https://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/research/human-activity-recognition/mpii-cooking-activities-dataset/)
