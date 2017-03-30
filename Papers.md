@@ -48,3 +48,5 @@
 [Deep Learning for Video Classification and Captioning](https://arxiv.org/pdf/1609.06782.pdf)
 
 [Convolutional Two-Stream Network Fusion for Video Action Recognition](https://arxiv.org/pdf/1604.06573.pdf)
+
+[Interaction Part Mining: A Mid-Level Approach for Fine-Grained Action Recognition](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Zhou_Interaction_Part_Mining_2015_CVPR_paper.pdf)
