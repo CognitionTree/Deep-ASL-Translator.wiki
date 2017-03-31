@@ -17,6 +17,10 @@
 
 [Colah's blog](http://colah.github.io)
 
+[Keras visualize activation Map](https://jacobgil.github.io/deeplearning/class-activation-maps)
+
+[Keras Visualize Filters](https://blog.keras.io/how-convolutional-neural-networks-see-the-world.html)
+
 # Courses:
 [Stanford's CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu)
 
