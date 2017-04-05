@@ -4,6 +4,7 @@
 [ASLLVD Updated Link](http://csr.bu.edu/asl/asllvd/annotate/index.html)
 * This contains the interface to download all videos of most updated dataset
 
+[Isolated Gesture Recognition Challenge](http://gesture.chalearn.org/2016-looking-at-people-cvpr-challenge/isogd-and-congd-datasets)
 
 # Other Useful Datasets (tentative):
 [Massey's hand gesture colour image dataset for ASL gestures](http://mro.massey.ac.nz/handle/10179/4514)
